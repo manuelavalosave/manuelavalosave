@@ -1,53 +1,35 @@
-### Hi there, i'm Manuel Avalos 👋
-<h3> 👨🏻•💻 About Me </h3>
+<p align="center">
+  <img src="banner.svg" alt="Manuel Avalos, AI Automation Engineer. Automatizo procesos con IA. Tu equipo recupera horas." width="100%">
+</p>
 
+<p align="center">
+  <a href="https://manuelavalos.dev"><img alt="Portafolio" src="https://img.shields.io/badge/Portafolio-manuelavalos.dev-f0b43c?style=for-the-badge&labelColor=0a0d0b"></a>
+  <a href="https://www.linkedin.com/in/manuelavalosdev"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-manuelavalosdev-4cc9f0?style=for-the-badge&labelColor=0a0d0b"></a>
+  <a href="mailto:manuelavalosave@gmail.com"><img alt="Correo" src="https://img.shields.io/badge/Correo-Hablemos-f0b43c?style=for-the-badge&labelColor=0a0d0b"></a>
+</p>
 
+## Hola, soy Manuel
 
-- 🤔 &nbsp; Exploring new technologies and developing software solutions and quick hacks.
+Ingeniero en Sistemas Computacionales en Nuevo León, México. Conecto APIs, bases de datos, repositorios y equipos para que lo repetitivo lo haga un flujo y no una persona.
 
-- 🎓 &nbsp; Studying Computer Science and Engineering at IIIT Vadodara and coding stuffs.
+**En qué me enfoco**
 
-- 🌱 &nbsp; Learning about Cloud Tech, Systems Design.
+- **Automatización de procesos** con n8n, Python y GitHub Actions
+- **Agentes de IA y asistentes con RAG** con OpenAI API, embeddings y búsqueda vectorial
+- **Integraciones y backend** con FastAPI, Node.js y APIs REST
 
-- ✍️ &nbsp; Pursuing Web Development as hobbies/side hustles.
+## Con qué trabajo
 
+| Área | Herramientas |
+| --- | --- |
+| IA | OpenAI API · RAG · embeddings · búsqueda vectorial · agentes de IA · Copilot |
+| Automatización | n8n · GitHub Actions · Jenkins · CI/CD |
+| Backend y web | Python · FastAPI · pytest · Node.js · TypeScript · React · PHP · Laravel |
+| Datos | PostgreSQL · MySQL · Sybase · MongoDB · Redis |
+| Cloud y entrega | AWS · Azure · Docker · OpenShift |
 
-```javascript
-const thai = {
-  pronouns:  "her",
-  code: [Javascript, HTML, CSS, Laravel,PHP, Python, Java,C#],
-  tools: [React, Node],
-  architecture: ["microservices", "event-driven", "design system pattern"],
-  cloud: ["azure"]
- }
-```
+## Disponibilidad
 
-### Tools 🛠️
+Abierto a oportunidades como **AI Automation Engineer**, remotas en México o híbridas en Nuevo León.
 
-| [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" alt="mysql" width="24">](https://www.mysql.com/) |  [<img src="https://cdn-icons-png.flaticon.com/512/873/873107.png" alt="firebase" width="24">](https://firebase.google.com/) | [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" alt="Git" width="24">](https://git-scm.com/) |  [<img src="https://logonoid.com/images/phpstorm-logo.png" alt="Phpstorm" width="24">](https://www.jetbrains.com/phpstorm/) | [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Visual_Studio_Code_1.18_icon.svg/1200px-Visual_Studio_Code_1.18_icon.svg.png" alt="vscode" width="24">](https://code.visualstudio.com/) | [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/ubuntu/ubuntu.png" alt="Ubuntu" width="24">](https://ubuntu.com/)  |  [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/redis/redis.png" alt="Redis" width="24">](https://redis.io/) | more| many more...
-|---|---|---|---|---|---|---|---|---|
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manuelavalosave" alt="manuelavalosave" widt="100%" />
-<h3> 🤝🏻 Connect with Me </h3>
-
-
-
-<a href="https://www.linkedin.com/in/soyavalosoficial/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Manuel%20Avalos?style=flat-square&logo=linkedin"></a>
-
-<a href="https://www.instagram.com/avalos_ia"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-Avalos_ia?style=flat-square&logo=instagram"></a>
-
-<a href="mailto:manuelavalosave@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-manuelavalosave@gmail.com-blue?style=flat-square&logo=gmail"></a>
-
-<!--
-**manuelavalosave/manuelavalosave** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> *In English:* AI Automation Engineer based in Mexico. I build process automations, AI agents and API integrations with Python, n8n and GitHub Actions.

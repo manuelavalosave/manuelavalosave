@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Manuel Avalos, AI Automation Engineer. Automatizo procesos con IA. Tu equipo recupera horas.">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1b211d" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" fill="#0a0d0b"/>
+  <rect width="1200" height="360" fill="url(#g)"/>
+  <path d="M24 60V24H60 M1140 24H1176V60 M1176 300V336H1140 M60 336H24V300" fill="none" stroke="#f0b43c" stroke-width="3"/>
+  <g font-family="'Arial Narrow','Roboto Condensed',Arial,sans-serif" font-weight="700">
+    <text x="64" y="80" fill="#f0b43c" font-size="20" letter-spacing="4">MANUEL AVALOS · AI AUTOMATION ENGINEER</text>
+    <text x="64" y="160" fill="#eeeade" font-size="58">AUTOMATIZO PROCESOS CON IA.</text>
+    <text x="64" y="230" fill="#f0b43c" font-size="58">TU EQUIPO RECUPERA HORAS.</text>
+  </g>
+  <g font-family="Consolas,'Courier New',monospace" font-size="19" fill="#c9cfc4">
+    <circle cx="72" cy="289" r="5" fill="#4cc9f0"/><text x="88" y="296">Python</text>
+    <circle cx="190" cy="289" r="5" fill="#f0b43c"/><text x="206" y="296">n8n</text>
+    <circle cx="276" cy="289" r="5" fill="#4cc9f0"/><text x="292" y="296">Agentes de IA</text>
+    <circle cx="466" cy="289" r="5" fill="#f0b43c"/><text x="482" y="296">OpenAI API</text>
+    <circle cx="622" cy="289" r="5" fill="#4cc9f0"/><text x="638" y="296">GitHub Actions</text>
+  </g>
+  <g fill="none" transform="translate(1030 180)">
+    <circle r="96" stroke="#2c352f" stroke-width="2"/>
+    <circle r="66" stroke="#f0b43c" stroke-width="3"/>
+    <ellipse rx="130" ry="34" transform="rotate(-18)" stroke="#4cc9f0" stroke-width="3"/>
+    <text y="17" text-anchor="middle" fill="#eeeade" font-family="Arial,sans-serif" font-weight="700" font-size="46">MA</text>
+  </g>
+</svg>
